@@ -1,0 +1,6 @@
+{
+  "name": "CI/CD Docker Website Deployment Guide",
+  "description": "An interactive guide, folder structure visualizer, and pipeline simulator for static website deployment using Docker, GitHub Actions, and Nginx.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
